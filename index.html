@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offer Review — 14200 E Otero Ave J25 &amp; J26</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy:      #3057A7;
+    --blue:      #5EA1C3;
+    --gold:      #FFD372;
+    --dark-gray: #575B5C;
+    --tan:       #85714D;
+    --body-bg:   #F4F2EE;
+    --white:     #ffffff;
+    --red:       #C0392B;
+    --green:     #2E7D52;
+    --slate:     #8A9BB5;
+    --muted:     #9a9a9a;
+    --card-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    background: var(--body-bg);
+    color: var(--dark-gray);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* ── ACCEPTANCE BANNER ── */
+  .acceptance-banner {
+    background: #7a3a00;
+    background: linear-gradient(135deg, #b35a00 0%, #8a3d00 100%);
+    color: #fff;
+    text-align: center;
+    padding: 12px 24px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+    border-bottom: 3px solid var(--gold);
+  }
+  .acceptance-banner strong { color: var(--gold); }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--navy);
+    padding: 24px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .header-left h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    color: #fff;
+    font-weight: 400;
+  }
+  .header-left p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    margin-top: 3px;
+  }
+  .header-left p + p { margin-top: 1px; }
+  .header-right { text-align: right; }
+  .header-right .firm-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--gold);
+    letter-spacing: 0.5px;
+  }
+  .header-right .tagline {
+    font-size: 11.5px;
+    color: rgba(255,255,255,0.55);
+    font-style: italic;
+    margin-top: 2px;
+  }
+
+  /* ── PAGE BODY ── */
+  .page { max-width: 960px; margin: 0 auto; padding: 32px 24px 60px; }
+
+  /* ── SECTION LABEL ── */
+  .section-label {
+    display: inline-block;
+    background: var(--dark-gray);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    font-variant: small-caps;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    margin-top: 32px;
+  }
+
+  /* ── CARD ── */
+  .card {
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+
+  /* ── TABLE ── */
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 10px 16px; text-align: left; vertical-align: middle; }
+  th {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--dark-gray);
+    background: #f9f8f6;
+    border-bottom: 2px solid #e8e5df;
+  }
+  td { border-bottom: 1px solid #f0ede8; font-size: 13.5px; }
+  tr:last-child td { border-bottom: none; }
+
+  /* offer column header */
+  .offer-col-header {
+    border-top: 3px solid var(--navy);
+    background: rgba(48,87,167,0.04) !important;
+    color: var(--navy) !important;
+    font-weight: 700 !important;
+  }
+  td.offer-val {
+    background: rgba(48,87,167,0.03);
+    font-weight: 500;
+  }
+
+  /* divider rows */
+  .divider-row td {
+    background: var(--slate);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    font-variant: small-caps;
+    padding: 6px 16px;
+    border-bottom: none;
+  }
+
+  /* net row */
+  .net-row td {
+    background: var(--gold) !important;
+    color: var(--navy) !important;
+    font-weight: 700;
+    font-size: 15px;
+    border-bottom: none;
+  }
+
+  /* color helpers */
+  .neg  { color: var(--red); }
+  .zero { color: var(--muted); font-style: italic; }
+  .pos  { color: var(--green); font-weight: 500; }
+
+  /* ── FOOTNOTE CARD ── */
+  .footnote-card {
+    background: #f9f8f6;
+    border: 1px solid #e8e5df;
+    border-radius: 8px;
+    padding: 16px 20px;
+    font-size: 12.5px;
+    color: #666;
+    margin-bottom: 10px;
+  }
+  .footnote-card strong { color: var(--dark-gray); }
+  .footnote-card ul { padding-left: 18px; margin-top: 8px; }
+  .footnote-card ul li { margin-bottom: 4px; }
+
+  /* ── CALLOUT BOXES ── */
+  .callout-gold {
+    background: #fffbef;
+    border-left: 4px solid var(--gold);
+    border-radius: 0 6px 6px 0;
+    padding: 12px 16px;
+    font-size: 13px;
+    margin: 10px 0;
+  }
+  .callout-blue {
+    background: #f0f6fb;
+    border-left: 4px solid var(--blue);
+    border-radius: 0 6px 6px 0;
+    padding: 12px 16px;
+    font-size: 13px;
+    margin: 10px 0;
+  }
+
+  /* ── CHIPS ── */
+  .chip {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+  .chip-cash { background: var(--navy); color: #fff; }
+  .chip-yes  { background: #e8f5ee; color: var(--green); }
+  .chip-na   { background: #f0ede8; color: var(--muted); }
+
+  /* ── INFO CARD ── */
+  .info-card {
+    background: #f0f4fa;
+    border: 1px solid #d0daea;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 12.5px;
+    color: #4a5568;
+    margin-bottom: 12px;
+  }
+  .info-card strong { color: var(--navy); }
+
+  /* ── TWO COL ── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  @media (max-width: 600px) { .two-col { grid-template-columns: 1fr; } header { padding: 20px; } }
+</style>
+</head>
+<body>
+
+<!-- ACCEPTANCE BANNER -->
+<div class="acceptance-banner">
+  ⚠️ Acceptance Deadline: <strong>Sunday, April 19, 2026 at 8:00 PM MST</strong> — This offer expires if not accepted in writing by this deadline.
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-left">
+    <h2>14200 E Otero Avenue, Units J-25 &amp; J-26</h2>
+    <p>Englewood, CO 80012 &nbsp;|&nbsp; Dove Valley Outdoor Storage Condominium</p>
+    <p>Seller: Paul Debonis</p>
+    <p>Listing Agent: Jake Freedle &nbsp;|&nbsp; Freedle and Associates LLC</p>
+  </div>
+  <div class="header-right">
+    <div class="firm-name">Freedle And Associates</div>
+    <div class="tagline">Helping You Find Your Place.</div>
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- ══════════════════════════════════════
+       SECTION 1: FINANCIAL SUMMARY
+  ══════════════════════════════════════ -->
+  <div class="section-label">Financial Summary — Seller Net at Closing</div>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:55%">Line Item</th>
+          <th class="offer-col-header" style="width:45%">Offer — Magstadt</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Purchase Price</td>
+          <td class="offer-val">$284,500</td>
+        </tr>
+        <tr class="divider-row"><td colspan="2">Deductions</td></tr>
+        <tr>
+          <td>Estimated Transaction Costs (see breakdown below)</td>
+          <td class="offer-val neg">($20,780)</td>
+        </tr>
+        <tr>
+          <td>Seller's Property Tax Proration (Jan 1 – May 20, 140 days)</td>
+          <td class="offer-val neg">($2,864)</td>
+        </tr>
+        <tr>
+          <td>HOA Assessment Credit to Buyer (May 21 – Dec 31, 225 days)</td>
+          <td class="offer-val neg">($1,085)</td>
+        </tr>
+        <tr>
+          <td>Possible Inspection-Related Costs (estimate)</td>
+          <td class="offer-val neg">($500)</td>
+        </tr>
+        <tr class="net-row">
+          <td>⭐ Estimated Net to Seller at Closing</td>
+          <td><strong>$259,271</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footnote-card">
+    <strong>Estimated Transaction Cost Breakdown — $20,780</strong>
+    <ul>
+      <li><strong>Listing Commission (3%):</strong> $8,535</li>
+      <li><strong>Buyer Broker Compensation (3%, per §29.1):</strong> $8,535</li>
+      <li><strong>Owner's Title Insurance Policy (est.):</strong> $3,000</li>
+      <li><strong>Owner's Extended Coverage (OEC) Premium (§8.1.3 — Seller pays):</strong> $60</li>
+      <li><strong>Closing Services Fee (§15.2 — split 50/50, Seller's half):</strong> $200</li>
+      <li><strong>Utility Transfer Fees (§15.8 — Seller pays, est.):</strong> $100</li>
+      <li><strong>Private Transfer Fee (§15.6 — Seller pays, est.):</strong> $150</li>
+      <li><strong>HOA Status Letter Fee (§15.3.1 — always Seller, est.):</strong> $200</li>
+      <li><strong>Water Transfer Fees (§15.7):</strong> N/A</li>
+      <li><strong>Seller Concession (§4.2):</strong> $0</li>
+    </ul>
+    <p style="margin-top:10px; color:#888; font-size:12px;">All figures are estimates. Final amounts will be confirmed on the closing disclosure prepared by the title company. Tax proration is based on 2025 actual taxes of $7,468 prorated over 365 days. HOA credit is based on annual assessment of $1,760 prorated over 365 days. Both amounts are subject to adjustment at closing.</p>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION 2: KEY DATES & DEADLINES
+  ══════════════════════════════════════ -->
+  <div class="section-label">Key Dates and Deadlines</div>
+
+  <div class="info-card">
+    <strong>Deadline Extension Rule (§3.3.3):</strong> Per this contract, deadlines that fall on a Saturday, Sunday, or Colorado state/federal holiday <strong>will NOT be extended</strong> to the next business day. All deadlines are strict as written. The Time of Day Deadline for all objection, resolution, examination, and termination deadlines is <strong>8:00 PM MST</strong>.
+  </div>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Deadline</th>
+          <th class="offer-col-header">Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Inspection Resolution Deadline</td>
+          <td class="offer-val">Monday, May 4, 2026</td>
+        </tr>
+        <tr>
+          <td>Appraisal Resolution Deadline</td>
+          <td class="offer-val">Thursday, May 14, 2026</td>
+        </tr>
+        <tr>
+          <td>New Loan Terms Deadline</td>
+          <td class="offer-val zero">N/A — Cash Purchase</td>
+        </tr>
+        <tr>
+          <td>New Loan Availability Deadline</td>
+          <td class="offer-val zero">N/A — Cash Purchase</td>
+        </tr>
+        <tr>
+          <td>Closing Date</td>
+          <td class="offer-val"><strong>Thursday, May 21, 2026</strong></td>
+        </tr>
+        <tr>
+          <td>Possession Date / Time</td>
+          <td class="offer-val"><strong>May 21, 2026 — Delivery of Deed</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footnote-card">
+    <strong>Note:</strong> Inspection Objection and Inspection Termination deadlines are both April 30, 2026. Appraisal Deadline is May 8, 2026 with Objection Deadline of May 11, 2026. Association Documents Deadline is April 24, 2026; termination deadline is May 5, 2026. All applicable deadlines end at <strong>8:00 PM MST</strong> per the Time of Day Deadline in §3.
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION 3: FINANCING & DOWN PAYMENT
+  ══════════════════════════════════════ -->
+  <div class="section-label">Financing and Down Payment</div>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th class="offer-col-header">Detail</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Loan Type</td>
+          <td class="offer-val"><span class="chip chip-cash">All Cash</span></td>
+        </tr>
+        <tr>
+          <td>Loan Amount</td>
+          <td class="offer-val zero">N/A — No Financing</td>
+        </tr>
+        <tr>
+          <td>Earnest Money</td>
+          <td class="offer-val">$5,000 — due by <strong>April 24, 2026</strong><br><span style="font-size:12px; color:#888;">Personal check, cashier's check, or wire to Capital Title</span></td>
+        </tr>
+        <tr>
+          <td>Cash at Closing</td>
+          <td class="offer-val">$279,500</td>
+        </tr>
+        <tr>
+          <td>Total Down Payment / Down %</td>
+          <td class="offer-val">$284,500 &nbsp;/&nbsp; <strong>100%</strong></td>
+        </tr>
+        <tr>
+          <td>Seller Concession (§4.2)</td>
+          <td class="offer-val zero">$0 — None</td>
+        </tr>
+        <tr>
+          <td>Buyer Confirmed Available Funds (§4.4.3)</td>
+          <td class="offer-val pos"><span class="chip chip-yes">✓ Confirmed</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION 4: INCLUSIONS REVIEW
+  ══════════════════════════════════════ -->
+  <div class="section-label">Inclusions Review</div>
+
+  <div class="card" style="padding: 20px 24px;">
+    <p style="font-weight:600; margin-bottom:8px; color: var(--dark-gray);">Part A — Buyers Have Requested the Following Inclusions (§2.5.3)</p>
+    <ul style="padding-left:18px; margin-bottom:12px;">
+      <li>Air compressor</li>
+    </ul>
+
+    <div class="callout-gold">
+      <strong>Action Item for Paul:</strong> Please review the inclusion above carefully. If you intend to keep the air compressor or if it does not convey with the sale, let Jake know right away so the contract can be corrected before you sign. Once the contract is executed, inclusions become binding.
+    </div>
+
+    <p style="font-weight:600; margin: 16px 0 8px; color: var(--dark-gray);">Part B — Due Diligence Documents Requested (§10.6.1.6)</p>
+    <p style="margin-bottom:10px;">The buyer has requested the following under §10.6.1.6.13:</p>
+    <ul style="padding-left:18px; margin-bottom:12px;">
+      <li>Any other documents currently in the seller's possession</li>
+    </ul>
+
+    <div class="callout-blue">
+      <strong>No immediate action required.</strong> If you have any documents related to the units — such as maintenance records, permits, or association correspondence — simply leave them available at the property during the inspection period and at closing. It is completely fine if you do not have specific documents on hand; there is nothing to track down or produce for this request.
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       SECTION 5: OTHER FACTORS
+  ══════════════════════════════════════ -->
+  <div class="section-label">Other Factors</div>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Factor</th>
+          <th class="offer-col-header">Detail</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="divider-row"><td colspan="2">Association</td></tr>
+        <tr>
+          <td>HOA / Association</td>
+          <td class="offer-val">Dove Valley Outdoor Storage Condominium — active association. Annual assessment: $1,760. Association documents due to buyer by April 24, 2026. Buyer has termination rights through May 5, 2026.</td>
+        </tr>
+        <tr>
+          <td>Special Assessments</td>
+          <td class="offer-val">Seller represents no unpaid regular or special assessments per §16.2. Any special assessment assessed prior to closing is Seller's obligation.</td>
+        </tr>
+        <tr class="divider-row"><td colspan="2">Possession &amp; Closing</td></tr>
+        <tr>
+          <td>Closing Date</td>
+          <td class="offer-val">May 21, 2026 — at Title Company</td>
+        </tr>
+        <tr>
+          <td>Possession</td>
+          <td class="offer-val">May 21, 2026 at Delivery of Deed — same day as closing. No post-closing occupancy gap.</td>
+        </tr>
+        <tr>
+          <td>Late Possession Penalty (§17)</td>
+          <td class="offer-val neg">$300 per day if Seller fails to deliver possession after closing occurs</td>
+        </tr>
+        <tr class="divider-row"><td colspan="2">Other Terms</td></tr>
+        <tr>
+          <td>Exclusions</td>
+          <td class="offer-val">Seller's Personal Property</td>
+        </tr>
+        <tr>
+          <td>Conditional Upon Sale of Other Property</td>
+          <td class="offer-val zero">N/A — Not contingent on any sale</td>
+        </tr>
+        <tr>
+          <td>Deed Type (§13)</td>
+          <td class="offer-val">Special Warranty Deed — Colorado standard. This limits Seller's warranty to the period of Seller's ownership only, which is the appropriate and customary form.</td>
+        </tr>
+        <tr>
+          <td>Contract Assignability</td>
+          <td class="offer-val">Not assignable by Buyer (§2.2)</td>
+        </tr>
+        <tr>
+          <td>Title</td>
+          <td class="offer-val">Buyer takes as Joint Tenants (Corey &amp; Katie Manh Magstadt)</td>
+        </tr>
+        <tr class="divider-row"><td colspan="2">Buyer's Agent &amp; Closing Company</td></tr>
+        <tr>
+          <td>Buyer's Agents</td>
+          <td class="offer-val">
+            <strong>Lisa Nguyen</strong><br>
+            RE/MAX Professionals — The International Group<br>
+            Ph: 303-669-5255 &nbsp;|&nbsp; lisanguyen@remax.net<br><br>
+            <strong>Carter Holt</strong><br>
+            RE/MAX Professionals<br>
+            Ph: 303-710-7487 &nbsp;|&nbsp; carter.holt@remax.net
+          </td>
+        </tr>
+        <tr>
+          <td>Earnest Money Holder / Closing Company</td>
+          <td class="offer-val">Capital Title</td>
+        </tr>
+        <tr>
+          <td>Appraisal Cost (§6.4)</td>
+          <td class="offer-val">Paid by Buyer</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- FOOTER NOTE -->
+  <div class="footnote-card" style="margin-top:24px; text-align:center; font-size:12px; color:#aaa;">
+    Prepared by Jake Freedle &nbsp;|&nbsp; Freedle and Associates LLC &nbsp;|&nbsp; jake@gofreedle.com &nbsp;|&nbsp; 720.934.6583 &nbsp;|&nbsp; gofreedle.com<br>
+    All figures are estimates for review purposes only. Final amounts confirmed at closing. &nbsp;|&nbsp; Document Date: April 17, 2026
+  </div>
+
+</div><!-- /page -->
+</body>
+</html>
